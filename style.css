@@ -1,0 +1,23 @@
+/* 夜の机に置かれた一通の手紙。上は夜、下は便箋。 */
+:root { --navy:#071425; --cream:#f3ebdb; --paper:#fbf6ea; --ink:#171a21; --soft:#5a5751; --wine:#5b1622; --lamp:#e9b872; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--navy); color:var(--ink); font:16px/2 "Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif; }
+.night { position:relative; min-height:360px; padding:28px 24px 150px; color:var(--cream); background:linear-gradient(rgba(7,20,37,.35),rgba(7,20,37,.1) 40%,var(--navy)),url(desk.jpg) center 35%/cover; }
+.night > * { max-width:640px; margin-inline:auto; }
+.night .name { display:block; font-size:15px; letter-spacing:.2em; color:var(--cream); text-decoration:none; }
+.night h1 { margin:92px auto 0; font-size:clamp(24px,6vw,34px); line-height:1.7; font-weight:500; letter-spacing:.06em; }
+main { position:relative; max-width:700px; margin:-110px auto 0; padding:56px clamp(22px,7vw,64px) 64px; background:var(--paper); border-radius:3px; box-shadow:0 18px 50px rgba(0,0,0,.5); }
+main::before { content:"覚"; position:absolute; top:-30px; right:44px; width:62px; height:62px; border-radius:48% 52% 50% 50%/52% 48% 52% 48%; background:var(--wine); color:#f0d6be; font-size:28px; line-height:60px; text-align:center; box-shadow:0 5px 12px rgba(40,10,10,.45); }
+h2 { margin:48px 0 10px; font-size:19px; font-weight:600; letter-spacing:.05em; }
+h2:first-child { margin-top:0; }
+h2::after { content:""; display:block; width:36px; margin-top:8px; border-top:1px solid var(--wine); }
+p { margin:0 0 14px; }
+ol { margin:0; padding:0; list-style:none; counter-reset:n; }
+ol li { counter-increment:n; padding:14px 0 14px 46px; position:relative; border-bottom:1px solid rgba(23,26,33,.12); }
+ol li::before { content:counter(n,cjk-ideographic); position:absolute; left:4px; color:var(--wine); font-size:20px; }
+dt { margin-top:22px; font-weight:600; }
+dd { margin:0; color:var(--soft); }
+a { color:var(--wine); }
+.meta { color:var(--soft); font-size:14px; }
+footer { padding:40px 24px 60px; text-align:center; font-size:14px; color:#b9bcc2; }
+footer a { color:var(--cream); margin:0 10px; }
